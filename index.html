@@ -1,0 +1,33 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Little Universe Called Elisa</title><meta name="description" content="A little digital experience, made especially for Elisa."><meta name="theme-color" content="#111111">
+<meta property="og:title" content="A Little Universe Called Elisa">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23111'/><text x='9' y='23' font-size='21' fill='%23D4AF77' font-family='serif'>E</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Caveat&family=Cormorant+Garamond:ital,wght@0,300;0,500;1,400&family=Manrope:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body class="lock">
+<div id="pre"><p>Preparing something for Elisa...</p><i><b id="bar"></b></i><span id="pct">0%</span></div>
+<div id="intro"><div class="env" id="env"><div class="back"></div><div class="paper">for Elisa</div><div class="front"></div><div class="flap"></div><div class="seal">E</div></div>
+<div id="lines"><p>Hey, Elisa.</p><p>I made something for you.</p><p>Not because it's a special day,</p><p>but because you deserve something special.</p></div>
+<button class="btn" id="open">Open Your Surprise</button><button class="link" id="skip">Skip animation</button></div>
+<header><a href="#universe">E.</a><button id="menu" class="link" aria-expanded="false">Menu</button>
+<nav id="nav"><a href="#universe">Universe</a><a href="#gallery">Gallery</a><a href="#notes">Notes</a><a href="#little">Little Things</a><a href="#ending">Ending</a></nav>
+<button id="music" class="link">Music off</button><input id="vol" type="range" min="0" max="1" step=".05" aria-label="Volume musik"><i id="progress"></i></header>
+<main>
+<section id="universe"><canvas id="sphere" aria-hidden="true"></canvas><h1>ELISA.</h1><p class="sub">A little universe of her own.</p>
+<p>Every person has something that makes them different. Sometimes, we just need to take a little time to notice it.</p><p class="hint">Move your cursor or touch to explore.</p></section>
+<section class="portrait light"><figure class="reveal" id="hero"></figure><div><p class="hand">Beautiful in your own way.</p><p>Chapter 01, a little universe.</p></div></section>
+<section id="gallery"><h2>The little moments.</h2><p class="sub">Some moments don't need a special reason to be remembered.</p><div id="strip"></div><p class="hint">Geser atau drag, klik foto untuk memperbesar.</p></section>
+<section id="notes" class="light"><h2>Things I want you to know.</h2><p class="sub">Little reminders, honest thoughts, and things worth saying.</p><div id="cards"></div><button class="btn" id="noteBtn">Open a little note</button></section>
+<section id="little"><h2>The little things.</h2><p class="sub">Sometimes, the smallest things make a difference.</p>
+<h3>A little constellation</h3><canvas id="stars" tabindex="0" aria-label="Rasi bintang, ketuk atau tekan Enter"></canvas><p class="out" id="starMsg" aria-live="polite">Ketuk sebuah bintang.</p>
+<h3>Pick a little reminder</h3><div class="row" id="picks"></div><p class="out" id="pickMsg" aria-live="polite"></p>
+<h3>Make a little wish</h3><div id="star" aria-hidden="true">✦</div><p>Something good you hope will happen. Tulisanmu ngga dikirim atau disimpan, dan boleh dikosongkan.</p>
+<div class="row"><input id="wish" autocomplete="off" aria-label="Harapan"><button class="btn" id="go">Let it go</button></div><p class="out" id="wishMsg" aria-live="polite"></p>
+<button class="btn" id="smile">Give me a reason to smile</button><p class="out" id="smileMsg" aria-live="polite"></p></section>
+<section id="ending"><h2>This little universe was made for you, Elisa.</h2><p id="endText" class="pre"></p><p>Thank you for being here.</p><p class="hand sign" id="sign"></p>
+<div class="row"><button class="btn" id="replay">Replay the experience</button><a class="btn" href="#gallery">Back to the gallery</a><button class="btn" id="again">Read the note again</button></div></section>
+</main>
+<dialog id="letter"><p class="pre hand" id="letterText"></p><form method="dialog"><button class="btn">Tutup</button></form></dialog>
+<dialog id="box"><img id="big" alt=""><p id="cap"></p><div class="row"><button class="btn" id="prev">Prev</button><form method="dialog"><button class="btn">Close</button></form><button class="btn" id="next">Next</button></div></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="js/config.js"></script><script src="js/main.js"></script></body></html>
